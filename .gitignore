@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+backend/.pytest_cache/
+backend/.coverage
+htmlcov/
+*.egg-info/
+.mypy_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+*.local
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Environment files
+.env*
+**/.env*
+!.env.example
+!**/.env.example
+
+# Databases / temp
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
